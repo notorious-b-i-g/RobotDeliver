@@ -1,0 +1,30 @@
+2026-05-28 10:20:18.644 === LOG RESET === BuildScene
+2026-05-28 10:20:18.663 [Bootstrap] persistentDataPath=C:/Users/sakan/AppData/LocalLow/DefaultCompany/RobotDeliver
+2026-05-28 10:20:18.714 [TrafficLight] Configured at (2.80, 0.00, -2.80)
+2026-05-28 10:20:18.714 [TrafficLight] Configured at (0.00, 0.00, 0.00)
+2026-05-28 10:20:19.126 [Bootstrap] Pedestrians: simple sway on pre-placed Pedestrians/.
+2026-05-28 10:20:21.335 [RobotAutopilot] area-intersection name=IntersectionPlate rect=(-5,00,-5,00,10,00,10,00)
+2026-05-28 10:20:21.336 [RobotAutopilot] area-road name=MainRoadA rect=(-3,20,-75,00,6,40,70,00)
+2026-05-28 10:20:21.338 [RobotAutopilot] area-road name=MainRoadB rect=(5,00,-3,20,70,00,6,40)
+2026-05-28 10:20:21.338 [RobotAutopilot] area-road MISSING name=MainRoadC
+2026-05-28 10:20:21.338 [RobotAutopilot] area-road MISSING name=MainRoadD
+2026-05-28 10:20:21.339 [RobotAutopilot] Started. Targets=3 Log=C:/RobotDeliver/RobotDeliver_Data\Generated\Logs\sim_debug.log
+2026-05-28 10:20:21.534 [RobotAutopilot] nav-drive distGoal=49,12 distSteer=0,00 cmd=(0,85,0,00)
+2026-05-28 10:20:42.035 [TrafficLight] Phase changed -> Yellow, duration=4,00s
+2026-05-28 10:20:42.036 [TrafficLight] Phase changed -> Yellow, duration=4,00s
+2026-05-28 10:20:46.040 [TrafficLight] Phase changed -> Red, duration=32,00s
+2026-05-28 10:20:46.040 [TrafficLight] Phase changed -> Red, duration=32,00s
+2026-05-28 10:21:18.052 [TrafficLight] Phase changed -> Green, duration=20,00s
+2026-05-28 10:21:18.053 [TrafficLight] Phase changed -> Green, duration=20,00s
+2026-05-28 10:21:38.066 [TrafficLight] Phase changed -> Yellow, duration=4,00s
+2026-05-28 10:21:38.066 [TrafficLight] Phase changed -> Yellow, duration=4,00s
+2026-05-28 10:21:42.079 [TrafficLight] Phase changed -> Red, duration=32,00s
+2026-05-28 10:21:42.079 [TrafficLight] Phase changed -> Red, duration=32,00s
+2026-05-28 10:22:14.080 [TrafficLight] Phase changed -> Green, duration=20,00s
+2026-05-28 10:22:14.082 [TrafficLight] Phase changed -> Green, duration=20,00s
+2026-05-28 10:22:34.087 [TrafficLight] Phase changed -> Yellow, duration=4,00s
+2026-05-28 10:22:34.088 [TrafficLight] Phase changed -> Yellow, duration=4,00s
+2026-05-28 10:22:38.092 [TrafficLight] Phase changed -> Red, duration=32,00s
+2026-05-28 10:22:38.092 [TrafficLight] Phase changed -> Red, duration=32,00s
+2026-05-28 10:23:10.108 [TrafficLight] Phase changed -> Green, duration=20,00s
+2026-05-28 10:23:10.109 [TrafficLight] Phase changed -> Green, duration=20,00s
